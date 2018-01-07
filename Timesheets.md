@@ -1,4 +1,4 @@
-Vegard: https://docs.google.com/spreadsheets/d/1rFIDhM-CdjOutzEznLUzYH28crenZECghZO3X_bB8E8/edit#gid=0<br>
-Håvard: https://docs.google.com/spreadsheets/d/1qXPm2sn9T3KznACgjPG0gwo7bNec9jflp0L2xGGRBoY/edit#gid=0<br>
-Oliver: https://docs.google.com/spreadsheets/d/1BNYnx6J2vrFJ0Sh1CapLvzW9Ul3dJsTdz1ls7-YKVrY/edit#gid=0<br>
+Vegard: https://docs.google.com/spreadsheets/d/1rFIDhM-CdjOutzEznLUzYH28crenZECghZO3X_bB8E8/edit#gid=0<br><br>
+Håvard: https://docs.google.com/spreadsheets/d/1qXPm2sn9T3KznACgjPG0gwo7bNec9jflp0L2xGGRBoY/edit#gid=0<br><br>
+Oliver: https://docs.google.com/spreadsheets/d/1BNYnx6J2vrFJ0Sh1CapLvzW9Ul3dJsTdz1ls7-YKVrY/edit#gid=0<br><br>
 Aner: 
