@@ -9,3 +9,4 @@ Vegard:<br>
 Mainly, my task has been to create the actual terrain generation. I solved this task using an algorithm called "Perlin noise". This algorithm generates a height map that pretty much resembles a realistic terrain, as it changes(from 0 to 1) with a smooth transition, and not with sudden spikes. With several iterations of this algorithm at a continuously smaller scale, more detailed terrain is allowed for generating. Next, I assigned terrain types to different height intervals, and used that to make a 3D mesh.
 
 Aner:<br>
+My main task was to focus on making the prefabs used in the game. I started out using Cinema 4d for this task, but halfway through the project, I changed to using Blender as I found it to be better suited for the modeling task. The main goal was to make prefabs that fit the biome system we were using, which we accomplished using our custom made prefabs.
