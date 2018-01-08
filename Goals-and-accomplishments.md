@@ -1,4 +1,6 @@
 Håvard:<br>
+I have been working on the networking part of the project, as well as the chunk system and prefab spawning. More info on this can be found here: https://drive.google.com/open?id=1-4FGHX_I30H4RCkVzbssDMiqU-gM7iFv<br>
+Also, I have been working on a biombe system and vegetation generation. The biome system is relatively simple. It consists of noise maps for temperature and humidity. Vegetation is generated using a biological model based on the biome system.
 
 Oliver:<br>
 Focused on making shaders to make the game prettier, halfway through the project time the scope homed in on making shaders that allows the world to have localized winds that might even change and swing. End result is shaders for water and vegetation that translates world coordinate to a map and reads off the values and samples direction and force of the wind in that point to animate the element accordingly.
