@@ -4,6 +4,6 @@ Oliver:<br>
 Focused on making shaders to make the game prettier, halfway through the project time the scope homed in on making shaders that allows the world to have localized winds that might even change and swing. End result is shaders for water and vegetation that translates world coordinate to a map and reads off the values and samples direction and force of the wind in that point to animate the element accordingly.
 
 Vegard:<br>
-Mainly, my task has been to create the actual terrain generation. I solved this task using an algorithm called "Perlin noise". This algorithm generates a height map that pretty much resembles a realistic terrain, as it changes(from 0 to 1) with a smooth transition, and not with sudden spikes. Next, I assigned terrain types to different height intervals, and used that to make a 3D mesh.
+Mainly, my task has been to create the actual terrain generation. I solved this task using an algorithm called "Perlin noise". This algorithm generates a height map that pretty much resembles a realistic terrain, as it changes(from 0 to 1) with a smooth transition, and not with sudden spikes. With several iterations of this algorithm at a continuously smaller scale, more detailed terrain is allowed for generating. Next, I assigned terrain types to different height intervals, and used that to make a 3D mesh.
 
 Aner:<br>
